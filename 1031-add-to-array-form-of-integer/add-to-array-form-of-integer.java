@@ -26,13 +26,10 @@ class Solution {
             carry=sum/10;
         }
         String ans=sb.reverse().toString();
-        char[] op=ans.toCharArray();
         
-        int[] arr=new int[num.length];
-        for(char ch:op){
-                int a=ch-'0';
-                lst.add(a);
-        }
+        for(int x = 0; x < ans.length(); x++) {
+    lst.add(ans.charAt(x) - '0');
+}
         return lst;
     }
 }
