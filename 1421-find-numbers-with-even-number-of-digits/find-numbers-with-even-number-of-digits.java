@@ -4,7 +4,6 @@ class Solution {
       for(int num:nums){
         int count=0;
         while(num>0){
-            int dig=num%10;
             count++;
             num/=10;
         }
